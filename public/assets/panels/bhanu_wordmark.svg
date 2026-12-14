@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 122" width="430" height="122">
+  <g fill="#ffffff">
+    <!-- B: wide geometric sci-fi with horizontal stencil split -->
+    <path d="M12 31 L58 31 C70 31 78 37 78 46 C78 52 74 56 68 58 L24 58 L24 44 L54 44 C59 44 62 45.5 62 48.5 C62 51.5 59 53 54 53 L24 53 L24 31 Z" opacity="0" />
+    <!-- B top + stem + bottom with diagonal corner bevels -->
+    <path d="M10 30 L56 30 C70 30 78 36 78 46 C78 53 73 58 65 59.5 C74 61 80 67 80 75 C80 85 71 92 57 92 L10 92 L10 66 L26 66 L26 79 L55 79 C61 79 64 77 64 73.5 C64 70 61 68 55 68 L26 68 L26 55 L53 55 C59 55 62 53 62 49 C62 45 59 43 53 43 L26 43 L26 57 L10 57 Z" />
+    <!-- Diagonal sci-fi cut on B inner bar -->
+    <polygon points="8,58 32,58 26,65 8,65" fill="#000000" />
+
+    <!-- H: wide geometric with angled stencil crossbar -->
+    <path d="M96 30 L113 30 L113 55 L146 55 L146 30 L163 30 L163 92 L146 92 L146 67 L113 67 L113 92 L96 92 Z" />
+    <polygon points="113,55 128,55 120,67 113,67" fill="#000000" />
+
+    <!-- A: matching DOLLAR's wide rounded apex and diagonal lower-left cut -->
+    <path d="M204 30 L220 30 C226 30 230 33 233 39 L262 92 L243 92 L236 79 L204 79 L211 67 L230 67 L215 41 C214 39 212 39 211 41 L182 92 L164 92 L196 37 C199 32 201 30 204 30 Z" />
+
+    <!-- N: wide geometric with diagonal slash -->
+    <path d="M276 30 L294 30 L328 74 L328 30 L345 30 L345 92 L327 92 L293 48 L293 92 L276 92 Z" />
+    <polygon points="274,56 296,42 296,53 274,67" fill="#000000" />
+
+    <!-- U: wide rounded bottom curve matching DOLLAR's O -->
+    <path d="M362 30 L379 30 L379 68 C379 75 384 79 394 79 C404 79 409 75 409 68 L409 30 L426 30 L426 68 C426 83 414 92 394 92 C374 92 362 83 362 68 Z" />
+    <polygon points="360,30 382,30 374,40 360,40" fill="#000000" />
+  </g>
+</svg>

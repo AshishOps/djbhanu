@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 122" width="1200" height="122">
+  <defs>
+    <!-- Single Butterfly-B + BHANU lockup -->
+    <g id="bhanu-lockup">
+      <!-- Symmetrical Butterfly Monogram with stylized B center -->
+      <g fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+        <!-- Left upper & lower wings -->
+        <path d="M52 54 C38 40 24 34 15 30 C19 42 21 53 29 58 C23 64 21 75 24 85 C33 81 44 73 52 63" />
+        <!-- Right upper & lower wings -->
+        <path d="M58 54 C72 40 86 34 95 30 C91 42 89 53 81 58 C87 64 89 75 86 85 C77 81 66 73 58 63" />
+      </g>
+      <!-- Center stylized B -->
+      <path d="M47 41 L57 41 C64 41 68 45 68 50 C68 54 65 57 60 58 C66 59 69 63 69 68 C69 74 64 78 57 78 L47 78 Z M52 46 L52 56 L57 56 C60 56 62 54 62 51 C62 48 60 46 57 46 Z M52 61 L52 73 L57 73 C61 73 63 71 63 67 C63 63 61 61 57 61 Z" fill="#ffffff" />
+
+      <!-- BHANU wide sci-fi wordmark -->
+      <g transform="translate(116, 17) scale(0.64)" fill="#ffffff">
+        <!-- B -->
+        <path d="M0 24 L46 24 C60 24 68 30 68 40 C68 47 63 52 55 53.5 C64 55 70 61 70 69 C70 79 61 86 47 86 L0 86 L0 60 L16 60 L16 73 L45 73 C51 73 54 71 54 67.5 C54 64 51 62 45 62 L16 62 L16 49 L43 49 C49 49 52 47 52 43 C52 39 49 37 43 37 L16 37 L16 51 L0 51 Z" />
+        <!-- H -->
+        <path d="M88 24 L105 24 L105 49 L138 49 L138 24 L155 24 L155 86 L138 86 L138 61 L105 61 L105 86 L88 86 Z" />
+        <!-- A -->
+        <path d="M196 24 L212 24 C218 24 222 27 225 33 L254 86 L235 86 L228 73 L196 73 L203 61 L222 61 L207 35 C206 33 204 33 203 35 L174 86 L156 86 L188 31 C191 26 193 24 196 24 Z" />
+        <!-- N -->
+        <path d="M268 24 L286 24 L320 68 L320 24 L337 24 L337 86 L319 86 L285 42 L285 86 L268 86 Z" />
+        <!-- U -->
+        <path d="M354 24 L371 24 L371 62 C371 69 376 73 386 73 C396 73 401 69 401 62 L401 24 L418 24 L418 62 C418 77 406 86 386 86 C366 86 354 77 354 62 Z" />
+      </g>
+    </g>
+  </defs>
+
+  <rect width="1200" height="122" fill="#000000" />
+  <use href="#bhanu-lockup" x="24" y="4" />
+  <use href="#bhanu-lockup" x="414" y="4" />
+  <use href="#bhanu-lockup" x="804" y="4" />
+</svg>

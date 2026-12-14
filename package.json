@@ -1,0 +1,10 @@
+{
+  "name": "djbhanu-presskit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first Electronic Presskit website for DJ BHANU, deployable on Cloudflare Pages.",
+  "scripts": {
+    "dev": "node server.js",
+    "deploy:pages": "npx wrangler pages deploy public --project-name=djbhanu-presskit"
+  }
+}
