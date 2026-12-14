@@ -5,6 +5,10 @@
   "description": "Mobile-first Electronic Presskit website for DJ BHANU, deployable on Cloudflare Pages.",
   "scripts": {
     "dev": "node server.js",
-    "deploy:pages": "npx wrangler pages deploy public --project-name=djbhanu-presskit"
+    "deploy": "wrangler deploy",
+    "deploy:pages": "wrangler pages deploy public --project-name=djbhanu-presskit"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
   }
 }
